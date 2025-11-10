@@ -10,9 +10,22 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "@google/model-viewer": "^4.1.0",
+    "@supabase/supabase-js": "^2.80.0",
+    "color-thief-browser": "^2.0.2",
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
     "framer-motion": "^12.23.24",
+    "lucide-react": "^0.553.0",
+    "multer": "^2.0.2",
+    "node-fetch": "^3.3.2",
+    "qrcode.react": "^4.2.0",
     "react": "^19.2.0",
-    "react-dom": "^19.2.0"
+    "react-dom": "^19.2.0",
+    "react-intersection-observer": "^10.0.0",
+    "react-router-dom": "^7.9.5",
+    "three": "^0.172.0",
+    "three-gltf-exporter": "^0.0.1"
   },
   "devDependencies": {
     "@eslint/js": "^9.36.0",

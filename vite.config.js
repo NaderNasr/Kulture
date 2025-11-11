@@ -15,5 +15,6 @@ export default defineConfig({
       '.loca.lt',              // ✅ if using localtunnel
     ],
     https: false,              // keep false for now — we’ll proxy HTTPS externally
+    base: "/kulture/",
   },
 });
